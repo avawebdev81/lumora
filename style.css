@@ -1,0 +1,284 @@
+/* home page body */
+
+body{
+    background-color: #FCE8EF;
+    font-family: arial, sans-serif;
+    padding: 30px;
+}
+.container{
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+h1{
+    color: #79566F;
+    font-size: 42px;
+    text-align: center;
+    margin-bottom: 12px;
+    
+}
+p{
+    color: #74666B;
+    font-size: 17px;
+    text-align: center;
+    line-height: 1.7;
+
+}
+
+.enter-button{
+    background-color: #DDA6BC;
+    color: white;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 30px;
+    display: inline-block;
+}
+
+/* second page */
+
+/* checklist */
+
+.daily-checklist{
+    background-color:white;
+    border-radius: 16px;
+    padding:20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.11);
+    border:1px solid #F2D5E0;
+}
+.daily-checklist h2{
+    margin-bottom: 20px;
+}
+.task-card{
+    display: flex;
+    align-items: center;
+    margin-bottom: 12px;
+    padding: 12px;
+    background-color: #FED3E0;
+    border-radius: 12px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.11);
+    border: 1px solid pink;
+    cursor: pointer;
+    justify-content: space-between;
+    position: relative;
+}
+.daily-checklist .task-card .completed {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+.task-menu {
+    display: none;
+    position: absolute;
+    right: 0;
+    top: 100%;
+    z-index: 10;
+    flex-direction: column;
+    gap: 5px;
+    background-color: white;
+    padding: 8px;
+    border: 1px solid #F2D5E0;
+    border-radius: 12px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.11);
+    min-width: 100px;
+}
+.task-menu.show{
+    display: flex;
+}
+
+.task-menu button {
+    border: none;
+    background: transparent;
+    padding: 9px 12px;
+    border-radius: 8px;
+    text-align: left;
+    cursor: pointer;
+}
+
+.task-menu button:hover {
+     background-color: #FFF0F5;
+}
+
+.task-card > button {
+    border: none;
+    background: transparent;
+    font-size: 22px;
+    color: #B77D93;
+    cursor: pointer;
+    padding: 4px 8px;
+    border-radius: 8px;
+}
+
+.task-card > button:hover {
+    background-color: #FFF0F5;
+}
+
+.add-task-area {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+#task-input {
+    padding: 12px;
+    border: 1px solid #F2D5E0;
+    border-radius: 10px;
+    font-size: 15px;
+    outline:none;
+    flex: 1;
+    min-width: 0;
+    box-sizing: border-box;
+    
+}
+#add-task {
+    padding: 10px 18px;
+    background-color: #FED3E0;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    cursor: pointer;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+    flex-shrink: 0;
+    width: 42px;
+    height: 42px;
+    font-size: 24px;
+    color: #8C5268;
+    transition: 0.2s;
+    
+}
+#add-task:hover {
+    background-color: #F2BFD0;
+    transform: scale(1.05);
+}
+
+.edit-box {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px;
+    margin-top: 10px;
+    background-color: #FFF0F5;
+    border: 1px solid #F2D5E0;
+    border-radius: 12px;
+    flex-wrap: wrap;
+}
+.edit-box input {
+    flex: 1;
+    min-width: 100px;
+    padding: 9px;
+    border: 1px solid #E8BDCE;
+    border-radius: 8px;
+    outline: none;
+}
+
+.edit-box button{
+    padding: 8px 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.edit-box button:first-of-type{
+    background-color: #F5B8CE;
+}
+
+.edit-box button:last-of-type {
+    background-color: #FFFFFF;
+}
+
+/* mood section */
+
+.mood-section, .notes-section{
+   background-color: white;
+   border-radius: 16px;
+   padding: 29px;
+   margin-top: 24px;
+   box-shadow: 0 4px 12px rgba(0,0,0,0.11);
+   border: 1px solid #F2D5E0;
+   
+}
+
+.mood-section h2, .notes-section h2{
+ color: #79566F;
+    margin-bottom: 16px;
+}
+
+.mood-options{
+    display:flex;
+    justify-content:center;
+    gap: 18px;
+    flex-wrap:wrap;
+    
+}
+.mood-options button:hover{
+    transform: translate(3px);
+    cursor: pointer;
+}
+
+/* notes section */
+
+.notes-section textarea{
+    width: 100%;
+    min-height: 120px;
+    padding: 12px;
+    border: 1px solid #E8CAD7;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 15px;
+    resize: vertical;
+    box-sizing: border-box;
+}
+.notes-section textarea:focus{
+    outline: none;
+    border-color: #DDA6BC;
+    box-shadow: 0 0 5px rgba(211, 166, 188, 0.4);
+}
+
+ /* overall page layout */
+ .page-header{
+    text-align: center;
+    padding: 35px 20px 20px;
+ }
+
+ .main-content{
+    width: 90%;
+    max-width: 750px;
+    margin: 0 auto;
+ }
+ .page-footer{
+    text-align: center;
+    padding: 30px 20px;
+    font-size: 14px;
+ }
+
+ /* Responsive design */
+ @media (maxwidth: 600px) {
+
+    .page-header {
+        padding: 25px 15px 15px;
+    }
+
+    .main-content {
+        width: 92%;
+    }
+
+    .daily-checklist, .mood-section, .notes-section {
+        padding: 16px;
+    }
+
+    .mood-options {
+        gap: 12px;
+    }
+
+    .mood-options button {
+        padding: 10px 13px;
+        font-size: 10px 13px;
+    }
+
+    .notes-section textarea {
+        font-size: 14px;
+    }
+
+ }
