@@ -1,4 +1,4 @@
-Lumora
+Lumora🌷
 
 Lumora is a simple daily checklist web app designed to help users organize task and build gentle daily roytines.
 
